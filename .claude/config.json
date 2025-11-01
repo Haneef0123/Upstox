@@ -1,0 +1,24 @@
+{
+  "projectInfo": {
+    "name": "Upstox",
+    "description": "Next.js application with Tailwind CSS and custom theming",
+    "framework": "Next.js 16",
+    "language": "TypeScript",
+    "styling": "Tailwind CSS v4"
+  },
+  "guidelines": [
+    "Use TypeScript for all new files",
+    "Follow the existing design system defined in src/app/globals.css",
+    "Use CSS variables for theming instead of hardcoded colors",
+    "Ensure components work in both light and dark modes",
+    "Use the App Router (src/app) for all routes",
+    "Import paths should use the @ alias (e.g., @/components)",
+    "Follow ESLint rules defined in .eslintrc.json"
+  ],
+  "conventions": {
+    "componentStyle": "Functional components with TypeScript",
+    "stateManagement": "React hooks (useState, useEffect, etc.)",
+    "styling": "Tailwind utility classes with design tokens",
+    "fileNaming": "camelCase for files, PascalCase for components"
+  }
+}
